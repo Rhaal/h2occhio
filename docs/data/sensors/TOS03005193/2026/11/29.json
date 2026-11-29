@@ -28,5 +28,15 @@
     "river": "Arno",
     "province": "PI",
     "station_name": "S. Giovanni alla Vena valle_r (RADIO)"
+  },
+  {
+    "sensor_id": "TOS03005193",
+    "timestamp": 1795988400,
+    "value": 1.09,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Arno",
+    "province": "PI",
+    "station_name": "S. Giovanni alla Vena valle_r (GPRS)"
   }
 ]
