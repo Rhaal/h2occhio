@@ -1,0 +1,12 @@
+[
+  {
+    "sensor_id": "TOS03004512",
+    "timestamp": 1796231700,
+    "value": 0.62,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Salarco",
+    "province": "SI",
+    "station_name": "Montepulciano (RADIO)"
+  }
+]
