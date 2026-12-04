@@ -1,0 +1,12 @@
+[
+  {
+    "sensor_id": "TOS03004002",
+    "timestamp": 1796377500,
+    "value": 0.03,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Carrione (ramo Colonnata)",
+    "province": "MS",
+    "station_name": "Colonnata Valle (RADIO)"
+  }
+]
