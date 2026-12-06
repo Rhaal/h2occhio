@@ -1,0 +1,12 @@
+[
+  {
+    "sensor_id": "TOS01005251",
+    "timestamp": 1796598000,
+    "value": 0.61,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Arno",
+    "province": "PI",
+    "station_name": "Bocca d'Arno (GPRS)"
+  }
+]

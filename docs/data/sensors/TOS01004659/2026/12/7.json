@@ -1,0 +1,12 @@
+[
+  {
+    "sensor_id": "TOS01004659",
+    "timestamp": 1796598000,
+    "value": -0.52,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Arno",
+    "province": "FI",
+    "station_name": "Nave di Rosano (GPRS)"
+  }
+]

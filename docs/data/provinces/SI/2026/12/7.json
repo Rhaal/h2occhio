@@ -1,0 +1,62 @@
+[
+  {
+    "sensor_id": "TOS01004965",
+    "timestamp": 1796598000,
+    "value": 0.72,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Elsa",
+    "province": "SI",
+    "station_name": "Poggibonsi (GPRS)"
+  },
+  {
+    "sensor_id": "TOS01005672",
+    "timestamp": 1796598000,
+    "value": -0.11,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "OmbroneGR",
+    "province": "SI",
+    "station_name": "Buonconvento (GPRS)"
+  },
+  {
+    "sensor_id": "TOS03005655",
+    "timestamp": 1796598000,
+    "value": -0.15,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Arbia",
+    "province": "SI",
+    "station_name": "Podere Nuovo (GPRS)"
+  },
+  {
+    "sensor_id": "TOS03005711",
+    "timestamp": 1796598000,
+    "value": -0.81,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Merse",
+    "province": "SI",
+    "station_name": "Montepescini (GPRS)"
+  },
+  {
+    "sensor_id": "TOS03005725",
+    "timestamp": 1796598000,
+    "value": -0.12,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Farma",
+    "province": "SI",
+    "station_name": "Petriolo (GPRS)"
+  },
+  {
+    "sensor_id": "TOS03005781",
+    "timestamp": 1796598000,
+    "value": -0.13,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Orcia",
+    "province": "SI",
+    "station_name": "S. Angelo Cinigiano (GPRS)"
+  }
+]

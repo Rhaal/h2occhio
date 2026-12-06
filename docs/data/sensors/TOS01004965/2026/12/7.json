@@ -1,0 +1,12 @@
+[
+  {
+    "sensor_id": "TOS01004965",
+    "timestamp": 1796598000,
+    "value": 0.72,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Elsa",
+    "province": "SI",
+    "station_name": "Poggibonsi (GPRS)"
+  }
+]

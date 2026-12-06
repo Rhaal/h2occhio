@@ -1,0 +1,52 @@
+[
+  {
+    "sensor_id": "TOS01004379",
+    "timestamp": 1796598000,
+    "value": 0.8,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Arno",
+    "province": "AR",
+    "station_name": "Stia (GPRS)"
+  },
+  {
+    "sensor_id": "TOS01004411",
+    "timestamp": 1796598000,
+    "value": 0.92,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Arno",
+    "province": "AR",
+    "station_name": "Subbiano (GPRS)"
+  },
+  {
+    "sensor_id": "TOS01004521",
+    "timestamp": 1796598000,
+    "value": 0.1,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Canale della Chiana",
+    "province": "AR",
+    "station_name": "Ponte Ferrovia FI-Roma (GPRS)"
+  },
+  {
+    "sensor_id": "TOS01004571",
+    "timestamp": 1796598000,
+    "value": 0.35,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Arno",
+    "province": "AR",
+    "station_name": "Montevarchi (GPRS)"
+  },
+  {
+    "sensor_id": "TOS19000702",
+    "timestamp": 1796598000,
+    "value": -0.08,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Tevere",
+    "province": "AR",
+    "station_name": "Pieve S. Stefano (GPRS)"
+  }
+]

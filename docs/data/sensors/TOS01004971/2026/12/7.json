@@ -1,0 +1,12 @@
+[
+  {
+    "sensor_id": "TOS01004971",
+    "timestamp": 1796598000,
+    "value": -0.19,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Elsa",
+    "province": "FI",
+    "station_name": "Castelfiorentino (GPRS)"
+  }
+]
