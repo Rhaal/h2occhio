@@ -1,0 +1,12 @@
+[
+  {
+    "sensor_id": "TOS03004995",
+    "timestamp": 1796703300,
+    "value": -0.18,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Arno",
+    "province": "PI",
+    "station_name": "Cassa Piaggioni Invaso (RADIO)"
+  }
+]
