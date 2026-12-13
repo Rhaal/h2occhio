@@ -2878,5 +2878,235 @@
     "window_minutes": 2160,
     "province": "SI",
     "station_name": "Abbadia S. S. - Vetta Amiata 1 (GPRS)"
+  },
+  {
+    "sensor_id": "TOS01000721",
+    "timestamp": 1797170400,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 15,
+    "province": "SI",
+    "station_name": "Bettolle (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01000721",
+    "timestamp": 1797170400,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 60,
+    "province": "SI",
+    "station_name": "Bettolle (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01000721",
+    "timestamp": 1797170400,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 180,
+    "province": "SI",
+    "station_name": "Bettolle (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01000721",
+    "timestamp": 1797170400,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 360,
+    "province": "SI",
+    "station_name": "Bettolle (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01000721",
+    "timestamp": 1797170400,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 720,
+    "province": "SI",
+    "station_name": "Bettolle (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01000721",
+    "timestamp": 1797170400,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 1440,
+    "province": "SI",
+    "station_name": "Bettolle (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01000721",
+    "timestamp": 1797170400,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 2160,
+    "province": "SI",
+    "station_name": "Bettolle (RADIO)"
+  },
+  {
+    "sensor_id": "TOS10002910",
+    "timestamp": 1797201000,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 15,
+    "province": "SI",
+    "station_name": "Vivo d'Orcia (GPRS)"
+  },
+  {
+    "sensor_id": "TOS10002910",
+    "timestamp": 1797201000,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 60,
+    "province": "SI",
+    "station_name": "Vivo d'Orcia (GPRS)"
+  },
+  {
+    "sensor_id": "TOS10002910",
+    "timestamp": 1797201000,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 180,
+    "province": "SI",
+    "station_name": "Vivo d'Orcia (GPRS)"
+  },
+  {
+    "sensor_id": "TOS10002910",
+    "timestamp": 1797201000,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 360,
+    "province": "SI",
+    "station_name": "Vivo d'Orcia (GPRS)"
+  },
+  {
+    "sensor_id": "TOS10002910",
+    "timestamp": 1797201000,
+    "value": 0.6,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 720,
+    "province": "SI",
+    "station_name": "Vivo d'Orcia (GPRS)"
+  },
+  {
+    "sensor_id": "TOS10002910",
+    "timestamp": 1797201000,
+    "value": 0.6,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 1440,
+    "province": "SI",
+    "station_name": "Vivo d'Orcia (GPRS)"
+  },
+  {
+    "sensor_id": "TOS10002910",
+    "timestamp": 1797201000,
+    "value": 0.6,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 2160,
+    "province": "SI",
+    "station_name": "Vivo d'Orcia (GPRS)"
+  },
+  {
+    "sensor_id": "TOS03004508",
+    "timestamp": 1797201900,
+    "value": 0.56,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Lago di Chiusi",
+    "province": "SI",
+    "station_name": "Sbarchino (RADIO)"
+  },
+  {
+    "sensor_id": "TOS03004512",
+    "timestamp": 1797201900,
+    "value": 0.69,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Salarco",
+    "province": "SI",
+    "station_name": "Montepulciano (RADIO)"
+  },
+  {
+    "sensor_id": "TOS07000001",
+    "timestamp": 1797201900,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 15,
+    "province": "SI",
+    "station_name": "Abbadia S. Salvatore (RADIO)"
+  },
+  {
+    "sensor_id": "TOS07000001",
+    "timestamp": 1797201900,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 60,
+    "province": "SI",
+    "station_name": "Abbadia S. Salvatore (RADIO)"
+  },
+  {
+    "sensor_id": "TOS07000001",
+    "timestamp": 1797201900,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 180,
+    "province": "SI",
+    "station_name": "Abbadia S. Salvatore (RADIO)"
+  },
+  {
+    "sensor_id": "TOS07000001",
+    "timestamp": 1797201900,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 360,
+    "province": "SI",
+    "station_name": "Abbadia S. Salvatore (RADIO)"
+  },
+  {
+    "sensor_id": "TOS07000001",
+    "timestamp": 1797201900,
+    "value": 2,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 720,
+    "province": "SI",
+    "station_name": "Abbadia S. Salvatore (RADIO)"
+  },
+  {
+    "sensor_id": "TOS07000001",
+    "timestamp": 1797201900,
+    "value": 2,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 1440,
+    "province": "SI",
+    "station_name": "Abbadia S. Salvatore (RADIO)"
+  },
+  {
+    "sensor_id": "TOS07000001",
+    "timestamp": 1797201900,
+    "value": 2,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 2160,
+    "province": "SI",
+    "station_name": "Abbadia S. Salvatore (RADIO)"
   }
 ]
