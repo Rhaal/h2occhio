@@ -3002,7 +3002,7 @@
   {
     "sensor_id": "TOS01000721",
     "timestamp": 1797406200,
-    "value": 0.4,
+    "value": 0.2,
     "unit": "mm",
     "type": "pluviometric",
     "window_minutes": 1440,
@@ -3012,7 +3012,7 @@
   {
     "sensor_id": "TOS01000721",
     "timestamp": 1797406200,
-    "value": 0.4,
+    "value": 0.2,
     "unit": "mm",
     "type": "pluviometric",
     "window_minutes": 2160,
