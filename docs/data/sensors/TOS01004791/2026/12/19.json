@@ -1,0 +1,12 @@
+[
+  {
+    "sensor_id": "TOS01004791",
+    "timestamp": 1797636900,
+    "value": 2.06,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Bisenzio",
+    "province": "FI",
+    "station_name": "S. Piero a Ponti (GPRS)"
+  }
+]

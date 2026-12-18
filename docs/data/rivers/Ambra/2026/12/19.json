@@ -1,0 +1,22 @@
+[
+  {
+    "sensor_id": "TOS01004568",
+    "timestamp": 1797634800,
+    "value": 0.53,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Ambra",
+    "province": "AR",
+    "station_name": "Bucine (RADIO)"
+  },
+  {
+    "sensor_id": "TOS03004563",
+    "timestamp": 1797636600,
+    "value": 0.27,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Ambra",
+    "province": "AR",
+    "station_name": "Ambra (RADIO)"
+  }
+]
