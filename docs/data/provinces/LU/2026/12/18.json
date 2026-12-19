@@ -8802,7 +8802,7 @@
   {
     "sensor_id": "TOS02000177",
     "timestamp": 1797578100,
-    "value": 67.5,
+    "value": 61.5,
     "unit": "mm",
     "type": "pluviometric",
     "window_minutes": 720,
@@ -8812,7 +8812,7 @@
   {
     "sensor_id": "TOS02000177",
     "timestamp": 1797578100,
-    "value": 68.7,
+    "value": 61.5,
     "unit": "mm",
     "type": "pluviometric",
     "window_minutes": 1440,
@@ -8822,7 +8822,7 @@
   {
     "sensor_id": "TOS02000177",
     "timestamp": 1797578100,
-    "value": 68.7,
+    "value": 61.5,
     "unit": "mm",
     "type": "pluviometric",
     "window_minutes": 2160,
