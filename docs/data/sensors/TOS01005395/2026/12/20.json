@@ -38,5 +38,15 @@
     "river": "Cecina",
     "province": "PI",
     "station_name": "Montegemoli (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01005395",
+    "timestamp": 1797795900,
+    "value": 1.7,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Cecina",
+    "province": "PI",
+    "station_name": "Montegemoli (RADIO)"
   }
 ]
