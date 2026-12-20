@@ -138,5 +138,75 @@
     "window_minutes": 2160,
     "province": "PT",
     "station_name": "Boscolungo (GPRS)"
+  },
+  {
+    "sensor_id": "TOS02000351",
+    "timestamp": 1797763500,
+    "value": 0.2,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 15,
+    "province": "PT",
+    "station_name": "Boscolungo (RADIO)"
+  },
+  {
+    "sensor_id": "TOS02000351",
+    "timestamp": 1797763500,
+    "value": 7.2,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 60,
+    "province": "PT",
+    "station_name": "Boscolungo (RADIO)"
+  },
+  {
+    "sensor_id": "TOS02000351",
+    "timestamp": 1797763500,
+    "value": 27,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 180,
+    "province": "PT",
+    "station_name": "Boscolungo (RADIO)"
+  },
+  {
+    "sensor_id": "TOS02000351",
+    "timestamp": 1797763500,
+    "value": 70.4,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 360,
+    "province": "PT",
+    "station_name": "Boscolungo (RADIO)"
+  },
+  {
+    "sensor_id": "TOS02000351",
+    "timestamp": 1797763500,
+    "value": 107.8,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 720,
+    "province": "PT",
+    "station_name": "Boscolungo (RADIO)"
+  },
+  {
+    "sensor_id": "TOS02000351",
+    "timestamp": 1797763500,
+    "value": 155.6,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 1440,
+    "province": "PT",
+    "station_name": "Boscolungo (RADIO)"
+  },
+  {
+    "sensor_id": "TOS02000351",
+    "timestamp": 1797763500,
+    "value": 194.1,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 2160,
+    "province": "PT",
+    "station_name": "Boscolungo (RADIO)"
   }
 ]
