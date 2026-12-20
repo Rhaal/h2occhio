@@ -13600,6 +13600,76 @@
     "station_name": "Fibia (GPRS)"
   },
   {
+    "sensor_id": "TOS11000006",
+    "timestamp": 1797792300,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 15,
+    "province": "GR",
+    "station_name": "Capalbio (RADIO)"
+  },
+  {
+    "sensor_id": "TOS11000006",
+    "timestamp": 1797792300,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 60,
+    "province": "GR",
+    "station_name": "Capalbio (RADIO)"
+  },
+  {
+    "sensor_id": "TOS11000006",
+    "timestamp": 1797792300,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 180,
+    "province": "GR",
+    "station_name": "Capalbio (RADIO)"
+  },
+  {
+    "sensor_id": "TOS11000006",
+    "timestamp": 1797792300,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 360,
+    "province": "GR",
+    "station_name": "Capalbio (RADIO)"
+  },
+  {
+    "sensor_id": "TOS11000006",
+    "timestamp": 1797792300,
+    "value": 0.2,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 720,
+    "province": "GR",
+    "station_name": "Capalbio (RADIO)"
+  },
+  {
+    "sensor_id": "TOS11000006",
+    "timestamp": 1797792300,
+    "value": 0.6,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 1440,
+    "province": "GR",
+    "station_name": "Capalbio (RADIO)"
+  },
+  {
+    "sensor_id": "TOS11000006",
+    "timestamp": 1797792300,
+    "value": 4,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 2160,
+    "province": "GR",
+    "station_name": "Capalbio (RADIO)"
+  },
+  {
     "sensor_id": "TOS07000046",
     "timestamp": 1797795000,
     "value": 3.8,
@@ -16928,5 +16998,75 @@
     "river": "Laguna",
     "province": "GR",
     "station_name": "Fibia (GPRS)"
+  },
+  {
+    "sensor_id": "TOS07000072",
+    "timestamp": 1797805800,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 15,
+    "province": "GR",
+    "station_name": "Sorano Meteo (RADIO)"
+  },
+  {
+    "sensor_id": "TOS07000072",
+    "timestamp": 1797805800,
+    "value": 0.2,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 60,
+    "province": "GR",
+    "station_name": "Sorano Meteo (RADIO)"
+  },
+  {
+    "sensor_id": "TOS07000072",
+    "timestamp": 1797805800,
+    "value": 0.4,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 180,
+    "province": "GR",
+    "station_name": "Sorano Meteo (RADIO)"
+  },
+  {
+    "sensor_id": "TOS07000072",
+    "timestamp": 1797805800,
+    "value": 0.4,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 360,
+    "province": "GR",
+    "station_name": "Sorano Meteo (RADIO)"
+  },
+  {
+    "sensor_id": "TOS07000072",
+    "timestamp": 1797805800,
+    "value": 7.3,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 720,
+    "province": "GR",
+    "station_name": "Sorano Meteo (RADIO)"
+  },
+  {
+    "sensor_id": "TOS07000072",
+    "timestamp": 1797805800,
+    "value": 17.5,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 1440,
+    "province": "GR",
+    "station_name": "Sorano Meteo (RADIO)"
+  },
+  {
+    "sensor_id": "TOS07000072",
+    "timestamp": 1797805800,
+    "value": 47.2,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 2160,
+    "province": "GR",
+    "station_name": "Sorano Meteo (RADIO)"
   }
 ]

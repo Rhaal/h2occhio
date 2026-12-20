@@ -1,0 +1,32 @@
+[
+  {
+    "sensor_id": "TOS01004705",
+    "timestamp": 1797808500,
+    "value": 0.71,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Greve",
+    "province": "FI",
+    "station_name": "Greve (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01004723",
+    "timestamp": 1797808500,
+    "value": 0.74,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Greve",
+    "province": "FI",
+    "station_name": "Tavarnuzze (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01004731",
+    "timestamp": 1797808500,
+    "value": 0.7,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Greve",
+    "province": "FI",
+    "station_name": "Ponte di Scandicci (RADIO)"
+  }
+]

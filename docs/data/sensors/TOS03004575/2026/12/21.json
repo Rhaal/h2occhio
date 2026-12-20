@@ -1,0 +1,12 @@
+[
+  {
+    "sensor_id": "TOS03004575",
+    "timestamp": 1797808500,
+    "value": 1.27,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Ciuffenna",
+    "province": "AR",
+    "station_name": "Terranuova (RADIO)"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "sensor_id": "TOS03005415",
+    "timestamp": 1797808500,
+    "value": 3.73,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Cecina",
+    "province": "PI",
+    "station_name": "Steccaia Q (RADIO)"
+  }
+]
