@@ -28,5 +28,15 @@
     "river": "Torrente Taverone",
     "province": "MS",
     "station_name": "Licciana Nardi (RADIO)"
+  },
+  {
+    "sensor_id": "TOS09000021",
+    "timestamp": 1797775200,
+    "value": 5.38,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Torrente Taverone",
+    "province": "MS",
+    "station_name": "Licciana Nardi (RADIO)"
   }
 ]
