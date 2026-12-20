@@ -239,3 +239,19 @@ test('writes indexes, catalogs, and generated index html from fixtures', () => {
     assert.match(rainHtml, /Prato Universit/);
     assert.match(rainHtml, /type=pluvio/);
 });
+
+test('Bisenzio reports local gaps and SIR deltas independently of archive cadence', () => {
+    const { stations } = normalizeHydrometricRows([
+        ['TOS01004791', 'Bisenzio', 'S. Piero', 'FI', '-', 'B', '5.50', '3.50',
+            '6.03', '224.40', '0.19', '1.61', '2.30', '20/12 14.10'],
+        ['TOS01004782', 'Bisenzio', 'Prato', 'PO', '-', 'B', '1.50', '1.00',
+            '1.50', '-', '-0.47', '-', '0', '20/12 14.00']
+    ], dayjs('2026-12-20'));
+    const html = renderIndexHtml(stations);
+    assert.match(html, /53 cm sopra L2/);
+    assert.match(html, /\+19 \/ \+161 \/ \+230/);
+    assert.match(html, /Alla soglia L2/);
+    assert.match(html, /-47 \/ — \/ 0/);
+    assert.match(html, /dato assente/);
+    assert.ok(html.includes('data-time="' + stations[0].latest_timestamp + '"'));
+});
