@@ -1,0 +1,12 @@
+[
+  {
+    "sensor_id": "TOS01005372",
+    "timestamp": 1797724800,
+    "value": 0.36,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Cecina",
+    "province": "PI",
+    "station_name": "Masso degli Specchi (RADIO)"
+  }
+]

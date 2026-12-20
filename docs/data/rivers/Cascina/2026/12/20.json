@@ -1,0 +1,12 @@
+[
+  {
+    "sensor_id": "TOS01005151",
+    "timestamp": 1797724800,
+    "value": 1.15,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Cascina",
+    "province": "PI",
+    "station_name": "Ponsacco (RADIO)"
+  }
+]
