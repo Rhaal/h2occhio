@@ -8782,7 +8782,7 @@
   {
     "sensor_id": "TOS02000177",
     "timestamp": 1797578100,
-    "value": 19.3,
+    "value": 16,
     "unit": "mm",
     "type": "pluviometric",
     "window_minutes": 180,
@@ -8792,7 +8792,7 @@
   {
     "sensor_id": "TOS02000177",
     "timestamp": 1797578100,
-    "value": 41.7,
+    "value": 16,
     "unit": "mm",
     "type": "pluviometric",
     "window_minutes": 360,
@@ -8802,7 +8802,7 @@
   {
     "sensor_id": "TOS02000177",
     "timestamp": 1797578100,
-    "value": 50.7,
+    "value": 16,
     "unit": "mm",
     "type": "pluviometric",
     "window_minutes": 720,
@@ -8812,7 +8812,7 @@
   {
     "sensor_id": "TOS02000177",
     "timestamp": 1797578100,
-    "value": 50.7,
+    "value": 16,
     "unit": "mm",
     "type": "pluviometric",
     "window_minutes": 1440,
@@ -8822,7 +8822,7 @@
   {
     "sensor_id": "TOS02000177",
     "timestamp": 1797578100,
-    "value": 50.7,
+    "value": 16,
     "unit": "mm",
     "type": "pluviometric",
     "window_minutes": 2160,
