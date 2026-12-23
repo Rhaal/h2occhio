@@ -1,0 +1,12 @@
+[
+  {
+    "sensor_id": "TOS01005461",
+    "timestamp": 1797988200,
+    "value": 0.57,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Cornia",
+    "province": "PI",
+    "station_name": "SP Lodano (GPRS)"
+  }
+]

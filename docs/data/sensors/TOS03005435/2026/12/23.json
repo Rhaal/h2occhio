@@ -1,0 +1,12 @@
+[
+  {
+    "sensor_id": "TOS03005435",
+    "timestamp": 1797986700,
+    "value": 0.74,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Cecina",
+    "province": "LI",
+    "station_name": "Cecina SP39 (RADIO)"
+  }
+]
