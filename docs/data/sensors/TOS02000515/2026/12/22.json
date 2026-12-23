@@ -272,7 +272,7 @@
   {
     "sensor_id": "TOS02000515",
     "timestamp": 1797972300,
-    "value": 9.4,
+    "value": 9.2,
     "unit": "mm",
     "type": "pluviometric",
     "window_minutes": 2160,
