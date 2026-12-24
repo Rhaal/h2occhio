@@ -1,0 +1,12 @@
+[
+  {
+    "sensor_id": "TOS03005611",
+    "timestamp": 1798073100,
+    "value": 0.37,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Bruna",
+    "province": "GR",
+    "station_name": "Lepri (GPRS)"
+  }
+]
