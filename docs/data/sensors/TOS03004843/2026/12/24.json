@@ -18,5 +18,15 @@
     "river": "Bure",
     "province": "PT",
     "station_name": "La Quercia (GPRS)"
+  },
+  {
+    "sensor_id": "TOS03004843",
+    "timestamp": 1798122900,
+    "value": 0.88,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Bure",
+    "province": "PT",
+    "station_name": "La Quercia (GPRS)"
   }
 ]
