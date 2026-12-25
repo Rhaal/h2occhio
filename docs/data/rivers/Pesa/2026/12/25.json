@@ -1,0 +1,22 @@
+[
+  {
+    "sensor_id": "TOS03004911",
+    "timestamp": 1798156800,
+    "value": 1.03,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Pesa",
+    "province": "FI",
+    "station_name": "Sambuca (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01004921",
+    "timestamp": 1798157400,
+    "value": 1.53,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Pesa",
+    "province": "FI",
+    "station_name": "Turbone (GPRS)"
+  }
+]
