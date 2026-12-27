@@ -23328,5 +23328,145 @@
     "river": "Santerno",
     "province": "FI",
     "station_name": "Firenzuola Coniale (GPRS)"
+  },
+  {
+    "sensor_id": "TOS01000911",
+    "timestamp": 1798322400,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 15,
+    "province": "FI",
+    "station_name": "Cavallina (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01000911",
+    "timestamp": 1798322400,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 60,
+    "province": "FI",
+    "station_name": "Cavallina (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01000911",
+    "timestamp": 1798322400,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 180,
+    "province": "FI",
+    "station_name": "Cavallina (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01000911",
+    "timestamp": 1798322400,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 360,
+    "province": "FI",
+    "station_name": "Cavallina (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01000911",
+    "timestamp": 1798322400,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 720,
+    "province": "FI",
+    "station_name": "Cavallina (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01000911",
+    "timestamp": 1798322400,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 1440,
+    "province": "FI",
+    "station_name": "Cavallina (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01000911",
+    "timestamp": 1798322400,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 2160,
+    "province": "FI",
+    "station_name": "Cavallina (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01001011",
+    "timestamp": 1798324200,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 15,
+    "province": "FI",
+    "station_name": "Villore (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01001011",
+    "timestamp": 1798324200,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 60,
+    "province": "FI",
+    "station_name": "Villore (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01001011",
+    "timestamp": 1798324200,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 180,
+    "province": "FI",
+    "station_name": "Villore (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01001011",
+    "timestamp": 1798324200,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 360,
+    "province": "FI",
+    "station_name": "Villore (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01001011",
+    "timestamp": 1798324200,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 720,
+    "province": "FI",
+    "station_name": "Villore (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01001011",
+    "timestamp": 1798324200,
+    "value": 0,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 1440,
+    "province": "FI",
+    "station_name": "Villore (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01001011",
+    "timestamp": 1798324200,
+    "value": 0.2,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 2160,
+    "province": "FI",
+    "station_name": "Villore (RADIO)"
   }
 ]
