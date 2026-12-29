@@ -1,0 +1,12 @@
+[
+  {
+    "sensor_id": "TOS01005472",
+    "timestamp": 1798512900,
+    "value": 0.47,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Cornia",
+    "province": "LI",
+    "station_name": "Ponte per Montioni 2 (GPRS)"
+  }
+]
