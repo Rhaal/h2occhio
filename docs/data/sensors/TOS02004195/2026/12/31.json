@@ -1,0 +1,12 @@
+[
+  {
+    "sensor_id": "TOS02004195",
+    "timestamp": 1798677900,
+    "value": 0.87,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Serchio",
+    "province": "LU",
+    "station_name": "Calavorno (GPRS)"
+  }
+]
