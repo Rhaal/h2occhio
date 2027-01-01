@@ -1,0 +1,12 @@
+[
+  {
+    "sensor_id": "TOS03004847",
+    "timestamp": 1798845300,
+    "value": 0.77,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Calice",
+    "province": "PO",
+    "station_name": "Variante Pratese (RADIO)"
+  }
+]
