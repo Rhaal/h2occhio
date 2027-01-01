@@ -33,6 +33,7 @@ type HydrometricStation = CatalogStation & {
     basin: string,
     source_order: number,
     flow?: number,
+    delta_m?: Record<number, number | null>,
     level?: number,
     limit_1_m?: number,
     limit_2_m?: number,
@@ -182,6 +183,7 @@ export function normalizeHydrometricRows(
             ...(limit1 === null ? {} : { first_limit_ratio: level / limit1 }),
             ...(limit2 === null ? {} : { second_limit_ratio: level / limit2 }),
             ...(coordinates ? coordinates : {}),
+            delta_m: { 1: parseNumericValue(row[10]), 3: parseNumericValue(row[11]), 6: parseNumericValue(row[12]) },
             ...(flow === null ? {} : { flow })
         });
     });
@@ -333,7 +335,65 @@ export function parseHydrometricStationCoordinates(source: string): Record<strin
     return coordinatesBySensorId;
 }
 
-export function renderIndexHtml(hydrometricStations: HydrometricStation[]): string {
+function renderBisenzio(hydro: HydrometricStation[], rain: PluviometricStation[]): string {
+    const gauges = [
+        ['TOS01004779', 'Gamberame'], ['TOS01004782', 'Prato'], ['TOS01004791', 'S. Piero a Ponti']
+    ];
+    const pluviometers = [
+        ['TOS01001151', 'Cantagallo'], ['TOS01001171', 'Vernio'], ['TOS11000503', 'Vaiano'],
+        ['TOS01004779', 'Gamberame'], ['TOS01001205', 'Prato Università']
+    ];
+    const number = (v?: number) => v == null ? '—' : v.toFixed(2).replace('.', ',');
+    const change = (v?: number | null) => v == null ? '—' : (v > 0 ? '+' : '') + Math.round(v * 100);
+    const stamp = (s: CatalogStation) =>
+        `<small>${formatTimestamp(s.latest_timestamp)} · <b data-time="${s.latest_timestamp}">verificare orario</b></small>`;
+    const link = (id: string, name: string, type: 'idro' | 'pluvio') =>
+        `<a href="${escapeHtml(sirDetailUrl(id, type))}">${name}</a>`;
+    const cards = gauges.map(([id, name]) => {
+        const s = hydro.find(x => x.sensor_id === id);
+        const title = link(id, name, 'idro');
+        if (!s || s.level == null) return `<article>${title} · dato assente</article>`;
+        const gap = s.limit_2_m == null ? null : Math.round((s.level - s.limit_2_m) * 100);
+        const label = gap == null ? 'L2 assente' : gap === 0 ? 'Alla soglia L2' :
+            Math.abs(gap) + (gap > 0 ? ' cm sopra L2' : ' cm sotto L2');
+        return `<article>
+            ${title}${stamp(s)}
+            <strong>${number(s.level)} m</strong>
+            <b class="${gap != null && gap >= 0 ? 'excess' : ''}">${label}</b>
+            <div>L1 ${number(s.limit_1_m)} m · L2 ${number(s.limit_2_m)} m</div>
+            <div>Δ 1 / 3 / 6 h (cm) · ${[1, 3, 6].map(h => change(s.delta_m?.[h])).join(' / ')}</div>
+            <div>Portata · ${number(s.flow)} m³/s</div>
+        </article>`;
+    });
+    const rows = pluviometers.map(([id, name]) => {
+        const s = rain.find(x => x.sensor_id === id);
+        return `<tr><td>${link(id, name, 'pluvio')}${s ? stamp(s) : ' · dato assente'}</td>
+            ${([15, 60, 180, 360] as const).map(w => `<td>${number(s?.accumulations_mm[w])}</td>`).join('')}</tr>`;
+    });
+    return `<section id="bisenzio">
+        <h2>Bisenzio · da monte a valle</h2>
+        <p>Ultime misure archiviate, ora italiana. Gli orari possono differire. Le soglie locali non sono allerte ufficiali.
+        <a href="${SIR_HYDROMETRIC_STATIONS_URL}">Verifica sul SIR</a> · <a href="https://www.cfr.toscana.it/">CFR Toscana</a></p>
+        <div class="gauges">${cards.join('')}</div>
+        <h3>Pioggia cumulata · mm</h3>
+        <div style="overflow:auto"><table><thead><tr><th>Stazione</th><th>15 min</th><th>1 h</th><th>3 h</th><th>6 h</th></tr></thead>
+        <tbody>${rows.join('')}</tbody></table></div>
+        <small>— dato assente · Ritardo evidenziato da 30 minuti. Aggiornamento automatico della pagina ogni 5 minuti.</small>
+    </section>
+    <script>
+        function showAge() {
+            document.querySelectorAll('#bisenzio [data-time]').forEach(el => {
+                const age = Math.floor((Date.now() / 1000 - Number(el.dataset.time)) / 60);
+                el.classList.toggle('excess', age >= 30 || age < 0);
+                el.textContent = age < 0 ? 'orario futuro' : (age >= 30 ? 'DATO VECCHIO · ' : '') + age + ' min fa';
+            });
+        }
+        showAge();
+        setInterval(showAge, 60000);
+    </script>`;
+}
+
+export function renderIndexHtml(hydrometricStations: HydrometricStation[], rain: PluviometricStation[] = []): string {
     const stationsByProvince = sortGroupedHydrometricStations(groupBy(hydrometricStations, (station) => station.province));
     const provinceSections = Object.entries(stationsByProvince)
         .map(([province, stations]) => renderHydrometricProvinceSection(province, stations))
@@ -348,7 +408,14 @@ export function renderIndexHtml(hydrometricStations: HydrometricStation[]): stri
         <meta http-equiv="cache-control" content="no-cache" />
         <meta http-equiv="expires" content="0" />
         <meta http-equiv="pragma" content="no-cache" />
+        <meta http-equiv="refresh" content="300" />
         <style>
+            #bisenzio { color: #17364b; font-variant-numeric: tabular-nums; }
+            #bisenzio .gauges { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,17rem),1fr)); gap: .75rem; }
+            #bisenzio article { padding: 1rem; background: #eef6fa; border-top: 4px solid #147685; }
+            #bisenzio small, #bisenzio strong { display: block; }
+            #bisenzio strong { font-size: 1.65rem; }
+            #bisenzio .excess { color: #a12010; background: #fff1df; }
             body { font-family: sans-serif; line-height: 1.45; margin: 2rem; }
             table { border-collapse: collapse; width: 100%; }
             th, td { border-bottom: 1px solid #ddd; padding: 0.4rem; text-align: left; }
@@ -359,7 +426,8 @@ export function renderIndexHtml(hydrometricStations: HydrometricStation[]): stri
     <body>
         <h1>Dati e risorse idrometria e pluviometria - Toscana</h1>
         <section>
-            <h2>Dati e risorse generali</h2>
+            ${renderBisenzio(hydrometricStations, rain)}
+        <h2>Dati e risorse generali</h2>
             <ul>
                 <li><a href="https://www.regione.toscana.it/allertameteo">Allerte meteo attuali</a></li>
                 <li><a href="https://www.sir.toscana.it/idrometria-pub">Mappa sensori e livelli di allerta idrogeologici</a></li>
@@ -436,7 +504,7 @@ export async function collectSirData(baseDataPath = path.join('docs', 'data')): 
 
     writeMeasurementIndexes(baseDataPath, measurements);
     writeCatalogs(baseDataPath, hydrometric.stations, pluviometric.stations);
-    fs.writeFileSync(path.join('docs', 'index.html'), renderIndexHtml(hydrometric.stations));
+    fs.writeFileSync(path.join('docs', 'index.html'), renderIndexHtml(hydrometric.stations, pluviometric.stations));
     fs.writeFileSync(path.join('docs', 'rain.html'), renderRainHtml(pluviometric.stations));
 
     return {

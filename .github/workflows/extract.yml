@@ -2,7 +2,7 @@ name: Extract SIR Toscana data
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "4,14,24,34,44,54 * * * *"
   workflow_dispatch:
 
 permissions:
