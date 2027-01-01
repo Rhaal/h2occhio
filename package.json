@@ -10,14 +10,14 @@
   "author": "Simone Chiesi <simone@chie.si>",
   "license": "GPL-3.0-only",
   "devDependencies": {
-    "@types/jsdom": "^21.1.6",
+    "@types/jsdom": "^30.0.0",
     "@types/jsonfile": "^6.1.4",
     "@types/node": "^20.10.7",
     "typescript": "^5.3.3"
   },
   "dependencies": {
     "dayjs": "^1.11.10",
-    "jsdom": "^24.0.0",
+    "jsdom": "^31.3.0",
     "jsonfile": "^6.1.0"
   }
 }
