@@ -68,5 +68,75 @@
     "window_minutes": 2160,
     "province": "FI",
     "station_name": "Ponte a Olmo (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01000931",
+    "timestamp": 1798859700,
+    "value": 1,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 15,
+    "province": "FI",
+    "station_name": "Ponte a Olmo (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01000931",
+    "timestamp": 1798859700,
+    "value": 4.4,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 60,
+    "province": "FI",
+    "station_name": "Ponte a Olmo (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01000931",
+    "timestamp": 1798859700,
+    "value": 11.4,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 180,
+    "province": "FI",
+    "station_name": "Ponte a Olmo (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01000931",
+    "timestamp": 1798859700,
+    "value": 23,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 360,
+    "province": "FI",
+    "station_name": "Ponte a Olmo (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01000931",
+    "timestamp": 1798859700,
+    "value": 30,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 720,
+    "province": "FI",
+    "station_name": "Ponte a Olmo (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01000931",
+    "timestamp": 1798859700,
+    "value": 30.2,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 1440,
+    "province": "FI",
+    "station_name": "Ponte a Olmo (RADIO)"
+  },
+  {
+    "sensor_id": "TOS01000931",
+    "timestamp": 1798859700,
+    "value": 38.4,
+    "unit": "mm",
+    "type": "pluviometric",
+    "window_minutes": 2160,
+    "province": "FI",
+    "station_name": "Ponte a Olmo (RADIO)"
   }
 ]

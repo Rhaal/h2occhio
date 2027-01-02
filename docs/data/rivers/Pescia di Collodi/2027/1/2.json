@@ -1,0 +1,12 @@
+[
+  {
+    "sensor_id": "TOS03005077",
+    "timestamp": 1798859700,
+    "value": 2.1,
+    "unit": "m",
+    "type": "hydrometric",
+    "river": "Pescia di Collodi",
+    "province": "LU",
+    "station_name": "San Salvatore (RADIO)"
+  }
+]
